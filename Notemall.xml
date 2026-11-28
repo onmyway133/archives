@@ -3,6 +3,24 @@
     <channel>
         <title>Notemall</title>
         <item>
+            <title>1.1.5</title>
+            <description><![CDATA[
+<ul>
+  <li>Type [[ over selected text to link it to a note. Link to Note is also in the right-click menu</li>
+  <li>Daily notes can start from a template: add Daily/Template.md, or create one in Vault settings</li>
+  <li>Choose the folder that pasted and dropped files are copied into, in Vault settings</li>
+  <li>Lighter on the battery while the app sits idle</li>
+  <li>The About and website links open the Notemall page</li>
+  <li>Anonymous daily usage counts help us see which versions are in use. Your notes are never sent</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 28 Nov 2026 17:07:33 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Notemall/releases/download/1.1.5/Notemall.zip" length="30458155" type="application/octet-stream" sparkle:edSignature="VPJO71f/kWvcsWZII2C+ktijCxHkf1daJGk477cYYgIr2rISRwUrii4bMDHGBDwxmtprmWvnb9mWhLGK/u+9Dw=="/>
+        </item>
+        <item>
             <title>1.1.4</title>
             <description><![CDATA[
 <ul>
