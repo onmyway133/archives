@@ -3,6 +3,20 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.2</title>
+            <description><![CDATA[
+<ul>
+  <li>Mark a conversation No Reply Needed to clear it from To Reply while it stays in your inbox. It comes back on its own if someone writes again</li>
+  <li>Press Control-Command-N, or find it in the right-click menu and the command palette</li>
+</ul>
+]]></description>
+            <pubDate>Sun, 29 Nov 2026 20:39:33 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.1.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.2/Mailfan.zip" length="31451250" type="application/octet-stream" sparkle:edSignature="bQEhJlf8HGnB8XxT3jRVk0Rp9+nJp625BcI0QMAixaLDl6dIM8OEd//0t4eTddg1XgRWH0dUd6vIfPoG1YsNBA=="/>
+        </item>
+        <item>
             <title>1.1.1</title>
             <description><![CDATA[
 <ul>
