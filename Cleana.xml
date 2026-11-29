@@ -3,6 +3,22 @@
     <channel>
         <title>Cleana</title>
         <item>
+            <title>1.4.4</title>
+            <description><![CDATA[
+<ul>
+  <li>Cleana is now free. Scan as often as you like, with no daily limit and no license to buy</li>
+  <li>Every feature is available to everyone, with no Pro upgrade</li>
+  <li>Settings are simpler, with the License pane gone</li>
+</ul>
+]]></description>
+            <pubDate>Sun, 29 Nov 2026 14:32:54 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.4.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Cleana/releases/download/1.4.4/Cleana.zip" length="18877437" type="application/octet-stream" sparkle:edSignature="H5Nkz8k04TYAzaJjf8z7OB7Q0YHZ445lGqLXkEgCjzCGOKo6Cpam+P0F/dHvpw/XeaRyZa8n4x40qkUpnCYnAQ=="/>
+        </item>
+
+        <item>
             <title>1.4.3</title>
             <description><![CDATA[
 <ul>
