@@ -3,6 +3,20 @@
     <channel>
         <title>Typefu</title>
         <item>
+            <title>1.2.2</title>
+            <description><![CDATA[
+<ul>
+  <li>Check for updates right from the menu bar menu</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 30 Nov 2026 21:58:05 +0100</pubDate>
+            <sparkle:version>14</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Typefu/releases/download/1.2.2/Typefu.zip" length="28690101" type="application/octet-stream" sparkle:edSignature="+WMT+mRYR2ExQ73eknp+F5gB5feI0+k4OSE9vXybLWD9KAphcZOxidA1D77a2AX6p6oQCd2wN0HqdnzLrJh6Dw=="/>
+        </item>
+
+        <item>
             <title>1.2.1</title>
             <description><![CDATA[
 <ul>
