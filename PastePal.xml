@@ -3,6 +3,19 @@
     <channel>
         <title>PastePal Standalone</title>
                                                                                                                                                                                                                                                 <item>
+            <title>2.22.7</title>
+            <description><![CDATA[
+<ul>
+  <li>Paste Stack moves to the next item only when you paste, so clipboard tools like Spotlight, Alfred or Raycast no longer step through your queue.</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 30 Nov 2026 22:26:02 +0100</pubDate>
+            <sparkle:version>248</sparkle:version>
+            <sparkle:shortVersionString>2.22.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/PastePal/releases/download/2.22.7/PastePal.zip" length="37762917" type="application/octet-stream" sparkle:edSignature="WMFOfRQlB3XEJK/qvNJxK5KgPOJoE+8T+N8nYTBAJx0VT5U8fQkkM0B7H5zCpPPvN5hQTumnNmU3/XP3ZvxPAg=="/>
+        </item>
+        <item>
             <title>2.22.6</title>
             <description><![CDATA[
 <ul>
