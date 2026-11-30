@@ -3,6 +3,21 @@
     <channel>
         <title>Cleana</title>
         <item>
+            <title>1.4.5</title>
+            <description><![CDATA[
+<ul>
+  <li>Every line of Cleana is now in the public repository, and you can build the app yourself from source</li>
+  <li>The download is less than half the size it was</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 30 Nov 2026 08:10:02 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.4.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Cleana/releases/download/1.4.5/Cleana.zip" length="7578542" type="application/octet-stream" sparkle:edSignature="PR1DxWDr5uU5bx16rj8XNVVC1ft+AD7qn1rjfNAVOrYDXWteG5njlMPYmqHN/0phMnMEaXlB5N40uMwbLyFEAg=="/>
+        </item>
+
+        <item>
             <title>1.4.4</title>
             <description><![CDATA[
 <ul>
