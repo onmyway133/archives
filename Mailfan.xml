@@ -3,6 +3,23 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.3</title>
+            <description><![CDATA[
+<ul>
+  <li>Light emails now turn dark in dark mode to match the app. Pictures and buttons stay as sent, and you can turn it off in Settings > Appearance</li>
+  <li>Sender avatars get a colorful gradient with white initials</li>
+  <li>Flag and tag counts in the sidebar now count conversations instead of single emails</li>
+  <li>AI agents connected through MCP can open a message straight from its Mailfan link</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 01 Dec 2026 22:16:05 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.1.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.3/Mailfan.zip" length="31476786" type="application/octet-stream" sparkle:edSignature="8fHQkhTnrhij/R1C2KEZfDf2iH593c6/lJWuCG84qotsVDHivh6xeSqz7XdzBw96vvWVBjdhpXq//SKwIGgTBA=="/>
+        </item>
+
+        <item>
             <title>1.1.2</title>
             <description><![CDATA[
 <ul>
