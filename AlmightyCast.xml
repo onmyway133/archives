@@ -3,6 +3,20 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.2</title>
+            <description><![CDATA[
+<ul>
+  <li>Tweaks have fresh 3D icons from Microsoft's Fluent Emoji, so they look the same on every macOS version</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 01 Dec 2026 22:52:20 +0100</pubDate>
+            <sparkle:version>120</sparkle:version>
+            <sparkle:shortVersionString>2.14.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.2/Almighty.zip" length="58255677" type="application/octet-stream" sparkle:edSignature="ZhZbEpP+0UXvLP3f0rbhBU9wYDe3SsTTWQ3cDtGTm1hW+cqWfVDnAnIzgtct1WUVDNj22I08l1HugAD6AVPvCg=="/>
+        </item>
+
+        <item>
             <title>2.14.1</title>
             <description><![CDATA[
 <ul>
