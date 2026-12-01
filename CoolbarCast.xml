@@ -6,6 +6,29 @@
         <description>Check out new Coolbar update</description>
         <language>en</language>
                                 <item>
+            <title>1.6.0</title>
+            <description>
+              <![CDATA[
+                  <ul>
+                    <li>Slide Over: hover the screen edge to open your favorite sites in a panel, with colorful edge tabs, a link picker and a keyboard shortcut. Turn it on in Settings.</li>
+                    <li>A new welcome tour that gets you set up in a minute</li>
+                    <li>Coolbar now speaks German, French, Spanish, Italian, Portuguese, Dutch, Russian, Turkish, Vietnamese, Japanese, Korean and Chinese</li>
+                    <li>A redesigned add and edit form: names fill in from the page title, and icon and color pickers are easier to use</li>
+                    <li>Settings now has a sidebar</li>
+                    <li>A bigger, clearer address bar in web windows</li>
+                    <li>A new Coolbar Pro page, with your license status in Settings</li>
+                    <li>A fresh app icon, and a Liquid Glass look on macOS 26</li>
+                    <li>Requires macOS 15 or later</li>
+                  </ul>
+              ]]>
+            </description>
+            <pubDate>Tue, 01 Dec 2026 23:00:20 +0100</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Coolbar/releases/download/1.6.0/Coolbar.zip" length="26637644" type="application/octet-stream" sparkle:edSignature="94BFbNRSxTKafXe2iWQzYeukoARW897Q1ZeAm9jx/rAvPPHSwCeROg2yPfuTl6rApoLJLu/PBsWW1HUUoraeDg=="/>
+        </item>
+        <item>
             <title>1.5.0</title>
             <description>
               <![CDATA[
