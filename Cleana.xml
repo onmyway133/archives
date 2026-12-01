@@ -3,6 +3,23 @@
     <channel>
         <title>Cleana</title>
         <item>
+            <title>1.5.0</title>
+            <description><![CDATA[
+<ul>
+  <li>A new Worktrees page under Review lists the git worktrees that Claude Code, Codex, Conductor and other coding agents leave behind, and shows which ones are already merged</li>
+  <li>Merged worktrees are selected for you, including squash merges and merged GitHub pull requests. Worktrees with uncommitted or unpushed work can't be selected</li>
+  <li>Each worktree's size includes the Derived Data Xcode built for it, and both go to the Trash together. The branch is kept</li>
+  <li>Scans that ask Xcode's tools about Simulators finish more reliably</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 01 Dec 2026 22:24:28 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.5.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Cleana/releases/download/1.5.0/Cleana.zip" length="7738605" type="application/octet-stream" sparkle:edSignature="4s/Pc3t7WnLXwmZp1m49TWlZdpDKr8o52YJMkGXcf4rKKDQxd/ixf+HdL6eWm+UxIyNDPtjEEgKIa29St+o0Aw=="/>
+        </item>
+
+        <item>
             <title>1.4.5</title>
             <description><![CDATA[
 <ul>
