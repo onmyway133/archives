@@ -3,6 +3,20 @@
     <channel>
         <title>SaveMode</title>
         <item>
+            <title>1.0.5</title>
+            <description><![CDATA[
+<ul>
+  <li>Improvements</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 02 Dec 2026 21:47:20 +0100</pubDate>
+            <sparkle:version>11</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/SaveMode/releases/download/1.0.5/SaveMode.zip" length="9904501" type="application/octet-stream" sparkle:edSignature="TQ6rHYZ/qluYjOB2Tnw4I/lkV5e1pVXkpW5bdBoN7ngrkRUEz5VMGIecHxLegHB3/TP9U6wbnFqqeXr/SoIsDw=="/>
+        </item>
+
+        <item>
             <title>1.0.4</title>
             <description><![CDATA[
 <ul>
