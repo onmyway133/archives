@@ -3,6 +3,21 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.3</title>
+            <description><![CDATA[
+<ul>
+  <li>Dictate shows each step as it works: Recording, Transcribing, then Pasted</li>
+  <li>Press Return when you're done talking, and the text is pasted into the app you're in and copied to the clipboard</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 07 Dec 2026 12:56:25 +0100</pubDate>
+            <sparkle:version>121</sparkle:version>
+            <sparkle:shortVersionString>2.14.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.3/Almighty.zip" length="58270849" type="application/octet-stream" sparkle:edSignature="VCAbiA/uzO+TRXAWB7OUebVVpY3/2RG7yHBa0yfb93wuNHuujztSwHtihZlwxlLkHr9z1uP9aYBYziMhaAZWAw=="/>
+        </item>
+
+        <item>
             <title>2.14.2</title>
             <description><![CDATA[
 <ul>
