@@ -3,6 +3,21 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.4</title>
+            <description><![CDATA[
+<ul>
+  <li>Pick an emoji for each account in Settings > Accounts. Mail you send shows it, so your own replies stand out in a conversation</li>
+  <li>Mailfan stays fast and reliable when left open for days with AI agents connected through MCP</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 08 Dec 2026 22:08:59 +0100</pubDate>
+            <sparkle:version>19</sparkle:version>
+            <sparkle:shortVersionString>1.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.4/Mailfan.zip" length="32061050" type="application/octet-stream" sparkle:edSignature="kKhoCxR9pJkbBumGTz/s49rMq1c4TQu+zbHl0IvSRtGsYBIgwNWWBOYVRLFB4SlIlOrlo0YiD+HM5h1UkNLRBQ=="/>
+        </item>
+
+        <item>
             <title>1.1.3</title>
             <description><![CDATA[
 <ul>
