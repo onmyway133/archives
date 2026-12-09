@@ -3,6 +3,19 @@
     <channel>
         <title>Notemall</title>
         <item>
+            <title>1.1.8</title>
+            <description><![CDATA[
+<ul>
+  <li>Selecting text in a note stays in the body or the title, so the title no longer gets highlighted along with the text</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 09 Dec 2026 19:08:54 +0100</pubDate>
+            <sparkle:version>10</sparkle:version>
+            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Notemall/releases/download/1.1.8/Notemall.zip" length="30147737" type="application/octet-stream" sparkle:edSignature="odyIdS4vts8v/T80Qy7TsMsceUS6c11XRjSi27txKwWGvbFGGM+vK59vCx6SpMU6fjtuR+9A78HM0tokTy5YDg=="/>
+        </item>
+        <item>
             <title>1.1.7</title>
             <description><![CDATA[
 <ul>
