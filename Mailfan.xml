@@ -3,6 +3,20 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.5</title>
+            <description><![CDATA[
+<ul>
+  <li>Your account icon shows as soon as you pick it, and it now appears next to the account in the sidebar too</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 08 Dec 2026 23:30:43 +0100</pubDate>
+            <sparkle:version>20</sparkle:version>
+            <sparkle:shortVersionString>1.1.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.5/Mailfan.zip" length="32066919" type="application/octet-stream" sparkle:edSignature="F0ER36B/pIAQlnTUUoR7OdhK6crFAb7hKddwGd+R4g1gDJX8baZRY5Uuw3Kl1YMD/WeKn/E4A+zUKN6RPJdACg=="/>
+        </item>
+
+        <item>
             <title>1.1.4</title>
             <description><![CDATA[
 <ul>
