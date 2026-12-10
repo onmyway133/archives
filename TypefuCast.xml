@@ -3,6 +3,22 @@
     <channel>
         <title>Typefu</title>
         <item>
+            <title>1.2.3</title>
+            <description><![CDATA[
+<ul>
+  <li>A fresh look for the main window: the editor sits on its own card over a frosted window</li>
+  <li>Colorful new icons in the sidebar</li>
+  <li>Each Settings pane opens with a friendly header</li>
+</ul>
+]]></description>
+            <pubDate>Thu, 10 Dec 2026 10:59:33 +0100</pubDate>
+            <sparkle:version>15</sparkle:version>
+            <sparkle:shortVersionString>1.2.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Typefu/releases/download/1.2.3/Typefu.zip" length="29279692" type="application/octet-stream" sparkle:edSignature="s60RqeXyrii6arAXEfIW+S/o9hg5xDveosEWcmAOzcn0Rd+lx3MfZYsvJHDkPKXtm5zmgySrXpef0eEfle2JCQ=="/>
+        </item>
+
+        <item>
             <title>1.2.2</title>
             <description><![CDATA[
 <ul>
