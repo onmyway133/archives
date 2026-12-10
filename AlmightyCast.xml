@@ -3,6 +3,26 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.5</title>
+            <description><![CDATA[
+<ul>
+  <li>A new Home page shows Popular tweaks in a cover flow and Guides as story cards</li>
+  <li>Guides are short articles that show the few tweaks you need for one job, with videos</li>
+  <li>Speak reads text aloud in the notch with your Mac's voices, or natural Kokoro voices you can download in Settings > Packages</li>
+  <li>Hover a tweak card to open its settings right away</li>
+  <li>The radial menu opens a group as an arc next to its slice when you hover it</li>
+  <li>The main window has a frosted glass look, and scrolling and switching filters feel faster</li>
+  <li>The Launcher shows search and results as two glass panels, with the search field ready to type in</li>
+</ul>
+]]></description>
+            <pubDate>Thu, 10 Dec 2026 13:05:40 +0100</pubDate>
+            <sparkle:version>123</sparkle:version>
+            <sparkle:shortVersionString>2.14.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.5/Almighty.zip" length="59975626" type="application/octet-stream" sparkle:edSignature="S6m6stShoCn+mGe/HlMB8Z+iImlwrIbe9wzSpPWtgFg5wYvTrU87xGTIhDHeyQZxmVEmrKMhKmugOXVT6dt7Aw=="/>
+        </item>
+
+        <item>
             <title>2.14.4</title>
             <description><![CDATA[
 <ul>
