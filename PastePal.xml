@@ -3,6 +3,25 @@
     <channel>
         <title>PastePal Standalone</title>
                                                                                                                                                                                                                                                 <item>
+            <title>2.22.8</title>
+            <description><![CDATA[
+<ul>
+  <li>A refreshed look for the main window and Settings, with livelier empty states.</li>
+  <li>Press the arrow keys to move from the search field straight into your results.</li>
+  <li>Deleting an app's clips now keeps the ones in collections, pinned, locked or named.</li>
+  <li>History now tidies up daily and shows its progress while it works.</li>
+  <li>Text from images is filled in only when Recognize Text in Images is turned on.</li>
+  <li>More complete Chinese translations.</li>
+</ul>
+]]></description>
+            <pubDate>Thu, 10 Dec 2026 11:23:46 +0100</pubDate>
+            <sparkle:version>249</sparkle:version>
+            <sparkle:shortVersionString>2.22.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/PastePal/releases/download/2.22.8/PastePal.zip" length="36073354" type="application/octet-stream" sparkle:edSignature="36a/R0xbhWz/c1F03CN7NoDv4X7/80cjpPwoxd82OdrqwZhJAf6dn2w5u+rao0yI1DxXWIja9+fH/vMwKzV9Bg=="/>
+        </item>
+
+<item>
             <title>2.22.7</title>
             <description><![CDATA[
 <ul>
