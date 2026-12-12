@@ -3,6 +3,22 @@
     <channel>
         <title>Typefu</title>
         <item>
+            <title>1.2.4</title>
+            <description><![CDATA[
+<ul>
+  <li>Groups in the action wheel now open in an outer ring beside them, so you always see where you are and can slide to a neighbouring group without going back</li>
+  <li>Rest the pointer on a group for a moment to open it, or click it to open it right away</li>
+  <li>More room around the editor card in the main window</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 12 Dec 2026 13:48:00 +0100</pubDate>
+            <sparkle:version>16</sparkle:version>
+            <sparkle:shortVersionString>1.2.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Typefu/releases/download/1.2.4/Typefu.zip" length="29322936" type="application/octet-stream" sparkle:edSignature="VJceR4fP4lspHLATq+3SNDTgUuxMyJc0d8AVGoumfL1OkRs3iu9A/WQGIypPeVBeGT5xMP25ONpVKzQq7wKdCg=="/>
+        </item>
+
+        <item>
             <title>1.2.3</title>
             <description><![CDATA[
 <ul>
