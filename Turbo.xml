@@ -3,6 +3,20 @@
     <channel>
         <title>Turbo</title>
         <item>
+            <title>1.0.5</title>
+            <description><![CDATA[
+<ul>
+  <li>New look: the search field and the results float as two frosted panels, with your wallpaper showing through</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 12 Dec 2026 23:41:56 +0100</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Turbo/releases/download/1.0.5/Turbo.zip" length="5623857" type="application/octet-stream" sparkle:edSignature="m2y0gh6vtdQLMdh1l0S4avvK2gqlxzdQhQD5tObYy0eMIW5ebhB+jMiAdMVFb9m4lSuOXAOWeg/VrmFKoqDlBQ=="/>
+        </item>
+
+        <item>
             <title>1.0.4</title>
             <description><![CDATA[
 <ul>
