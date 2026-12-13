@@ -3,6 +3,28 @@
     <channel>
         <title>Typefu</title>
         <item>
+            <title>1.2.5</title>
+            <description><![CDATA[
+<ul>
+  <li>AI actions now open as a chat: your text and each result appear as messages, so you can keep asking for changes until it reads right, then insert or copy it</li>
+  <li>One click tone chips to make a result friendly, casual, professional, shorter or longer</li>
+  <li>New Reply from Screen: drag over an email, chat or comment and Typefu drafts your reply, ready to refine and insert</li>
+  <li>Add screenshots or image files to any AI chat for more context</li>
+  <li>Use Claude or Codex with the Claude or ChatGPT plan you already have, through Claude Code or the Codex command line tool</li>
+  <li>Your own AI servers can now be marked as able to read images, so screenshots go to them as images</li>
+  <li>The launcher and popups sit on a frosted background that keeps text easy to read</li>
+  <li>The Reply AI action writes complete replies instead of leaving placeholders</li>
+  <li>Rounder editor card corners that match the header inside it</li>
+</ul>
+]]></description>
+            <pubDate>Sun, 13 Dec 2026 23:03:07 +0100</pubDate>
+            <sparkle:version>17</sparkle:version>
+            <sparkle:shortVersionString>1.2.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Typefu/releases/download/1.2.5/Typefu.zip" length="29413339" type="application/octet-stream" sparkle:edSignature="s9xqLdVUgeWOV5wXnFdDCT4JWZtA9UmNrT0JuGtRYko4v4BR6vAC6VfvHviUBXaRKF8lx+IS9FIF/m6MvLSACA=="/>
+        </item>
+
+        <item>
             <title>1.2.4</title>
             <description><![CDATA[
 <ul>
