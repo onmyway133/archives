@@ -3,6 +3,22 @@
     <channel>
         <title>Typefu</title>
         <item>
+            <title>1.2.6</title>
+            <description><![CDATA[
+<ul>
+  <li>AI actions can now start from a screen capture: set an action's input to Capture the screen, drag over what you want it to work on, and refine the result in the chat</li>
+  <li>Reply from Screen is now a built-in AI action you can edit, reorder and change like the others</li>
+  <li>Screenshots taken from the AI chat and Reply from Screen now come through every time</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 14 Dec 2026 11:27:46 +0100</pubDate>
+            <sparkle:version>18</sparkle:version>
+            <sparkle:shortVersionString>1.2.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Typefu/releases/download/1.2.6/Typefu.zip" length="29413259" type="application/octet-stream" sparkle:edSignature="XxuzIzFIZb82VRur6o8ac1inn5tIqR4bwURPq8pvPquPj/tQWWilss8Iqqe8bVXoOJORmVg0n5M1b2Aof3ExDQ=="/>
+        </item>
+
+        <item>
             <title>1.2.5</title>
             <description><![CDATA[
 <ul>
