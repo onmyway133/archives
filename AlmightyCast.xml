@@ -3,6 +3,20 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.6</title>
+            <description><![CDATA[
+<ul>
+  <li>Dictate keeps every word when you talk for a long time, not only short sentences</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 15 Dec 2026 12:12:15 +0100</pubDate>
+            <sparkle:version>124</sparkle:version>
+            <sparkle:shortVersionString>2.14.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.6/Almighty.zip" length="60044385" type="application/octet-stream" sparkle:edSignature="bF49GMAt6GdZxnDrClNr6Q3wwwfByOCT+7HgPDJKKadxvYatpYSvwwe0S+i2QPlOwjkNGe3VOkr0hCyWu1ScAQ=="/>
+        </item>
+
+        <item>
             <title>2.14.5</title>
             <description><![CDATA[
 <ul>
