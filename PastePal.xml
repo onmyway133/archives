@@ -3,6 +3,21 @@
     <channel>
         <title>PastePal Standalone</title>
                                                                                                                                                                                                                                                 <item>
+            <title>2.22.9</title>
+            <description><![CDATA[
+<ul>
+  <li>Links keep everything they need when Remove Tracking from URLs is on, like a YouTube video ID or a page number. Only the tracking parts are removed.</li>
+  <li>Pasting from the queue with your own shortcut now goes through each item in order, in every app.</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 15 Dec 2026 10:45:21 +0100</pubDate>
+            <sparkle:version>250</sparkle:version>
+            <sparkle:shortVersionString>2.22.9</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/PastePal/releases/download/2.22.9/PastePal.zip" length="36083416" type="application/octet-stream" sparkle:edSignature="Ov6wMmA/8jpfMXKgPWV4ikHnUDaql+d5mDbf31BJI0iZ06UMmCx3cqEkzNmJ4fmlS3cjDfpdQdrKwdzjdtXIDw=="/>
+        </item>
+
+<item>
             <title>2.22.8</title>
             <description><![CDATA[
 <ul>
