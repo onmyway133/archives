@@ -3,6 +3,20 @@
     <channel>
         <title>Notemall</title>
         <item>
+            <title>1.2.0</title>
+            <description><![CDATA[
+<ul>
+  <li>Use the AI plan you already pay for: pick Claude Code, Codex or GitHub Copilot in Settings > AI, and Notemall answers through that tool on your Mac.</li>
+  <li>The app menu stops showing Notemall Pro once you have Pro.</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 19 Dec 2026 23:46:26 +0100</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>1.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Notemall/releases/download/1.2.0/Notemall.zip" length="30264300" type="application/octet-stream" sparkle:edSignature="KStl1vOIdG7pSg/RNO0y2EKI4qlPh5Iz5eSijKwZ+EmUzPuaYD7arf2JrSv3DR6NtRCbHdQS4uyYCTTA5+naBg=="/>
+        </item>
+        <item>
             <title>1.1.9</title>
             <description><![CDATA[
 <ul>
