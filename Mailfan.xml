@@ -3,6 +3,22 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.6</title>
+            <description><![CDATA[
+<ul>
+  <li>Mailfan opens and refreshes much faster, and stays smooth while it checks for new mail</li>
+  <li>A new account bar on the left of the sidebar. Click an account to see only its inbox, flags, tags and folders, or All to see every account together</li>
+  <li>New People list: everyone you write to, with the most recent first, their unread mail, and how many conversations you've had. Click someone to see every conversation with them</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 19 Dec 2026 23:40:18 +0100</pubDate>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.1.6</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.6/Mailfan.zip" length="32266857" type="application/octet-stream" sparkle:edSignature="OkI10Ma4qa43lW3ZJxcslt4iX60FJz1xOm8Z/X8GmVcwZ4fV0mTUAC5X+r9zttw6P7P1EAbYzC6tvT7hj8Y5Cw=="/>
+        </item>
+
+        <item>
             <title>1.1.5</title>
             <description><![CDATA[
 <ul>
