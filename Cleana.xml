@@ -3,6 +3,21 @@
     <channel>
         <title>Cleana</title>
         <item>
+            <title>1.5.1</title>
+            <description><![CDATA[
+<ul>
+  <li>Scanning a group like Tools, or a single tool, now shows progress only on the pages it covers, and Smart Scan says what is being scanned</li>
+  <li>Finding build folders in your projects is about twice as fast</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 19 Dec 2026 22:08:24 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.5.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Cleana/releases/download/1.5.1/Cleana.zip" length="7765353" type="application/octet-stream"/>
+        </item>
+
+        <item>
             <title>1.5.0</title>
             <description><![CDATA[
 <ul>
