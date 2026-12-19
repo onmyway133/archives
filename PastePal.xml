@@ -3,6 +3,24 @@
     <channel>
         <title>PastePal Standalone</title>
                                                                                                                                                                                                                                                 <item>
+            <title>2.23.0</title>
+            <description><![CDATA[
+<ul>
+  <li>iCloud sync starts as soon as you turn it on, with no need to restart PastePal.</li>
+  <li>A pinned Side Window now stays open after you paste or copy.</li>
+  <li>Clips of files you have deleted show a warning sign, and the preview tells you the original file is gone.</li>
+  <li>Deleting a clip with an image also removes its image file, so it no longer takes up iCloud storage.</li>
+  <li>The Edit, Peer Share and Queue windows have a calmer frosted background.</li>
+</ul>
+]]></description>
+            <pubDate>Sat, 19 Dec 2026 23:32:52 +0100</pubDate>
+            <sparkle:version>251</sparkle:version>
+            <sparkle:shortVersionString>2.23.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/PastePal/releases/download/2.23.0/PastePal.zip" length="36138717" type="application/octet-stream" sparkle:edSignature="0QRq6lTYFUJGpt+yXaIpD5N+DYaWhNn+XIqcGmt2/Y5ixHi2E51wWPrHCwU9KXG99LnprvCw+xXvuX41bYBLAA=="/>
+        </item>
+
+        <item>
             <title>2.22.9</title>
             <description><![CDATA[
 <ul>
