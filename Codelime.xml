@@ -3,6 +3,26 @@
     <channel>
         <title>Codelime</title>
         <item>
+            <title>2.0.1</title>
+            <description><![CDATA[
+<ul>
+  <li>Markdown preview works offline and keeps your place while you type</li>
+  <li>Tick off checklist items right in the preview</li>
+  <li>Callouts, math, diagrams, footnotes and emoji in Markdown, plus a Copy button on every code block</li>
+  <li>Three preview styles: GitHub, Book and Compact</li>
+  <li>Pick editor themes from a grid that shows each one with real code</li>
+  <li>A searchable language picker for folders, with a new set of language icons</li>
+  <li>More room around the text in the editor</li>
+  <li>Quick Insert copies snippets exactly as written</li>
+</ul>
+]]></description>
+            <pubDate>Sun, 20 Dec 2026 11:19:13 +0100</pubDate>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Codelime/releases/download/2.0.1/Codelime.zip" length="28480940" type="application/octet-stream" sparkle:edSignature="H9sn1gmYIbcLl7krrBkxYz9cRzROe3xmzftZPzjc8jySsaAC7CA8nmrgeMCaBcKm78ASC9mX4SXDX9ta7jAjCQ=="/>
+        </item>
+        <item>
             <title>2.0.0</title>
             <description><![CDATA[
 <ul>
