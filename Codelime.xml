@@ -3,6 +3,22 @@
     <channel>
         <title>Codelime</title>
         <item>
+            <title>2.0.2</title>
+            <description><![CDATA[
+<ul>
+  <li>Format now tidies code properly in many more languages: JavaScript, TypeScript, JSON, CSS, HTML, Markdown, YAML, GraphQL, PHP, XML, SQL, C, C++, Objective-C, Java, C#, Go and Python</li>
+  <li>Formatting is faster and keeps the app responsive, and follows your indent width and tabs setting</li>
+  <li>When code can't be formatted, a note shows where to look</li>
+  <li>Snippet Info opens in a popover, so it closes with a click</li>
+</ul>
+]]></description>
+            <pubDate>Sun, 20 Dec 2026 22:16:43 +0100</pubDate>
+            <sparkle:version>51</sparkle:version>
+            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Codelime/releases/download/2.0.2/Codelime.zip" length="31649516" type="application/octet-stream" sparkle:edSignature="+r+18zomfwOwzIWPW/4dF9yAr6LgtqOJBFlEXMXYYTU6qTZog8y1OGTJ8lvRqoYSRBjnGsbDi5ucUYxWHkMnAQ=="/>
+        </item>
+        <item>
             <title>2.0.1</title>
             <description><![CDATA[
 <ul>
