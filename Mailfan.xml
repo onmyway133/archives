@@ -3,6 +3,20 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.7</title>
+            <description><![CDATA[
+<ul>
+  <li>New colorful sidebar icons make each mailbox and folder easier to spot at a glance, in light and dark mode. People has its own icon now too</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 21 Dec 2026 22:49:32 +0100</pubDate>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.1.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.7/Mailfan.zip" length="31993638" type="application/octet-stream" sparkle:edSignature="LAQavwgBJYMEEyJ55lirTusST7tlAXSsvTTo51WJb0pM2gxdsPyCWl49N0zkbBS8tFd5Cr0y4nrborwUJJaTDA=="/>
+        </item>
+
+        <item>
             <title>1.1.6</title>
             <description><![CDATA[
 <ul>
