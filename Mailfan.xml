@@ -3,6 +3,20 @@
     <channel>
         <title>Mailfan</title>
         <item>
+            <title>1.1.8</title>
+            <description><![CDATA[
+<ul>
+  <li>Paste a copied image or screenshot into a new message with Command-V and it's added as an attachment. Files copied in Finder work the same way</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 21 Dec 2026 23:00:11 +0100</pubDate>
+            <sparkle:version>24</sparkle:version>
+            <sparkle:shortVersionString>1.1.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Mailfan/releases/download/1.1.8/Mailfan.zip" length="31997827" type="application/octet-stream" sparkle:edSignature="o3Q234raJECebSjdGTqf4OIgHsWeT4+HukfB/W+CI9kHvl2NSpGsMDDQmEMKdQPCYha2Qwyik8hDeoeNViLkCw=="/>
+        </item>
+
+        <item>
             <title>1.1.7</title>
             <description><![CDATA[
 <ul>
