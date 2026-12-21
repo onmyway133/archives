@@ -3,6 +3,28 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.7</title>
+            <description><![CDATA[
+<ul>
+  <li>Chat with Zeus using your GitHub Copilot subscription, alongside Claude Code and Codex</li>
+  <li>Ask Zeus about "this page" and he knows which page is open in Safari or Chrome</li>
+  <li>Zeus finds tweaks from everyday words like "prevent sleep", and can run them when you chat through Claude Code, Codex or Copilot</li>
+  <li>Your message shows in Zeus's bubble right away, with a thinking indicator while he works</li>
+  <li>Open a chat from the new Ask Zeus button in the menu bar popover</li>
+  <li>AI providers in Settings are compact cards that are easier to scan</li>
+  <li>Select files on the File Shelf and press Delete to take them off, your files stay where they are</li>
+  <li>Convert Media shows format, codec and size as dropdowns, so the panel is easier to read</li>
+  <li>Dictate adds your text once in more apps, and removes filler words to suit the language you speak</li>
+</ul>
+]]></description>
+            <pubDate>Mon, 21 Dec 2026 22:45:16 +0100</pubDate>
+            <sparkle:version>125</sparkle:version>
+            <sparkle:shortVersionString>2.14.7</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.7/Almighty.zip" length="60149640" type="application/octet-stream" sparkle:edSignature="Ci37UW7VmapuD/qW9Q6wGR3DyLhKnzOBEWV3wO+49nq6daB9vbbNw5Paj0T8N419bLnx8cIEwfuh/zgsne5JCA=="/>
+        </item>
+
+        <item>
             <title>2.14.6</title>
             <description><![CDATA[
 <ul>
