@@ -3,6 +3,20 @@
     <channel>
         <title>Notemall</title>
         <item>
+            <title>1.2.1</title>
+            <description><![CDATA[
+<ul>
+  <li>Paste Markdown and it arrives formatted, with headings, lists, tasks, tables and code blocks in place.</li>
+  <li>New Paste as Plain Text in the Edit menu (Shift-Command-V) keeps the symbols exactly as you copied them.</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 22 Dec 2026 22:19:55 +0100</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Notemall/releases/download/1.2.1/Notemall.zip" length="30264337" type="application/octet-stream" sparkle:edSignature="gnd5zUFOGfm26LCqeQeN5YL8M7+zbP4UYcmyqydLNzISTkyqUFZYgBZwIsGfJM0L1twkthIM3IRFo21hMiAOCQ=="/>
+        </item>
+        <item>
             <title>1.2.0</title>
             <description><![CDATA[
 <ul>
