@@ -3,6 +3,25 @@
     <channel>
         <title>Almighty</title>
         <item>
+            <title>2.14.8</title>
+            <description><![CDATA[
+<ul>
+  <li>Keep chatting with Zeus without a pause, your next message is ready to send as soon as he answers</li>
+  <li>Start typing after selecting text in a reply and it goes straight to the message field, with your draft kept</li>
+  <li>View Shortcuts opens in the notch and follows you as you switch apps</li>
+  <li>Camera Mirror shows in the notch, and you can still pop it out as a floating bubble</li>
+  <li>Emoji Alias shows its matches right where you type, and stays out of the way when you write a time like 10:30</li>
+  <li>Hover any tweak in the main window to open its settings from the wrench button</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 23 Dec 2026 00:00:45 +0100</pubDate>
+            <sparkle:version>126</sparkle:version>
+            <sparkle:shortVersionString>2.14.8</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/IndieGoodies/Almighty/releases/download/2.14.8/Almighty.zip" length="60206113" type="application/octet-stream" sparkle:edSignature="4406ypZHuCj+ZcoMosGV8gEIQGv8UrYGTVwmWN7K93578FYnZXSThUsLTkBbIuXllF9lKJQv53SRN6qhBRD6Cw=="/>
+        </item>
+
+        <item>
             <title>2.14.7</title>
             <description><![CDATA[
 <ul>
