@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>Freepass</title>
+        <item>
+            <title>1.0.1</title>
+            <description><![CDATA[
+<ul>
+  <li>Get new versions inside Freepass: it looks for them by itself, or choose Check for Updates in the Freepass menu</li>
+  <li>Prefer to check yourself? Turn off automatic checks in Settings &gt; About</li>
+</ul>
+]]></description>
+            <pubDate>Tue, 22 Dec 2026 23:38:33 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Freepass/releases/download/1.0.1/Freepass.zip" type="application/octet-stream" sparkle:edSignature="cXzjvOBxFzESr5jWIj78EVnIzW70A+iV7XDvPl+KxNYMI8BSdgHKzButOJTJ8vb2k0ow2AEWZRuo0OzkoSodBA==" length="7503812"/>
+        </item>
+    </channel>
+</rss>
