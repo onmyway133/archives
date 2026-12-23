@@ -3,6 +3,23 @@
     <channel>
         <title>Freepass</title>
         <item>
+            <title>1.0.4</title>
+            <description><![CDATA[
+<ul>
+  <li>Edit folders and tags: right-click one in the sidebar to change its name and color</li>
+  <li>Rename a tag once and it updates on every item that has it</li>
+  <li>Pick a color when you make a new folder or tag</li>
+  <li>Tags now show as color dots, so they're easier to tell apart</li>
+  <li>The lock screen now fills the whole window</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 23 Dec 2026 11:16:13 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.0.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Freepass/releases/download/1.0.4/Freepass.zip" type="application/octet-stream" sparkle:edSignature="0pdWV/E7xDNmbVKK2zy0L+vf+hhnn9gO/lgwqOPheNjhfN3wrhDHyxkod5fLqeIRxIaMn5tBLFj8HM08KPENAg==" length="7874949"/>
+        </item>
+        <item>
             <title>1.0.3</title>
             <description><![CDATA[
 <ul>
