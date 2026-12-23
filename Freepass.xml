@@ -3,6 +3,21 @@
     <channel>
         <title>Freepass</title>
         <item>
+            <title>1.0.2</title>
+            <description><![CDATA[
+<ul>
+  <li>Move in from 1Password, Apple Passwords, Bitwarden, or a CSV file: choose File &gt; Import from Another App</li>
+  <li>Check what will be added and pick the vault before anything is saved</li>
+  <li>Import the same file again safely, because items you already have are skipped</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 23 Dec 2026 09:46:29 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.0.2</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Freepass/releases/download/1.0.2/Freepass.zip" type="application/octet-stream" sparkle:edSignature="CziEoRGK78PQq7F+jciyTQKOyV6yLjU0roCbrVyyKjVy9pfkj8SLp3cvU00TTEoDN++4V4M6E8ii4gpX56QqBA==" length="7699575"/>
+        </item>
+        <item>
             <title>1.0.1</title>
             <description><![CDATA[
 <ul>
