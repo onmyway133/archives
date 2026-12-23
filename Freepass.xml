@@ -3,6 +3,23 @@
     <channel>
         <title>Freepass</title>
         <item>
+            <title>1.0.3</title>
+            <description><![CDATA[
+<ul>
+  <li>Let coding agents use a key without seeing it: they run a command, and Freepass hides the secret from the output</li>
+  <li>See the exact command in the Touch ID prompt before you approve it</li>
+  <li>Agents can no longer read secret values unless you allow it in Settings &gt; Agents</li>
+  <li>In scripts, use freepass run instead of freepass get, which now prints only to a terminal</li>
+  <li>Freepass and its command line tool now verify each other before sharing anything</li>
+</ul>
+]]></description>
+            <pubDate>Wed, 23 Dec 2026 10:41:47 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.0.3</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/onmyway133/Freepass/releases/download/1.0.3/Freepass.zip" type="application/octet-stream" sparkle:edSignature="cKQ6y10clPCNB58FcAThUYiWW6nCfDyfmGR6sEJvFQ6KGHhxPaeJdq1abqLYxJHw8bEbvjNWUExJJ8weREYnBA==" length="7833937"/>
+        </item>
+        <item>
             <title>1.0.2</title>
             <description><![CDATA[
 <ul>
